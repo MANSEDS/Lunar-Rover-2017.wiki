@@ -16,4 +16,4 @@ Not all of the design was realised in the final build before the competition, ho
 
 # The Future
 
-The current work completed has yielded a working rover, and has allowed those involved to develop their skills tremendously. It is hoped any teams who encounter this repository may benefit from our experience; and that it serves to help develop their skills in electronics, programming, systems design and mechanical engineering.
+The current work completed has yielded a working rover, and has allowed those involved to develop their skills tremendously. It is hoped any teams who encounter this repository may benefit from our experience; that it serves to help develop their skills in electronics, programming, systems design and mechanical engineering.
