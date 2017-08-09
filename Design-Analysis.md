@@ -18,3 +18,32 @@ By far the least considered - and resultantly biggest failure - was the wiring. 
 
 ## Sensors
 
+The [proximity sensors](https://www.pololu.com/product/1135) selected lacked any field of view, meaning that they only detected things directly in a line in front of them. This meant that with the three sets selected, good coverage of drive angles could not be achieved.The rest of the sensors were well-selected for the design, however the [inertial measurement unit](https://www.pololu.com/product/2736) selected was under-utilised; using one more would have allowed for relative tracking of the chassis and robotic arm.
+
+The [breakout board](https://www.sparkfun.com/products/13233) used for the [FLIR Lepton sensor](http://www.flir.com/cores/lepton/) worked, however it did not provide quick enough time-to-image (at < 0.5 seconds) to provide a good streaming experience of the FLIR sensor. The FLIR sensor itself provided good resolution of ice against Earth terrain - no testing was made for lunar condition.
+
+## Drive System
+
+The [H bridge selected](http://www.robotshop.com/uk/l298-dual-h-bridge-dc-motor-controller.html) lacked any surge protection, and was responsible for two motors. This meant the drive system was easily overburdened. The [motors](http://www.robotshop.com/uk/12v-26rpm-583oz-in-precision-planetary-gearmotor.html) and [wheels](http://www.active-robots.com/dagu-wheel-120x60mm-pair-with-4mm-shaft-adapters-chrome) selected for the design performed ideally, with good traction and torque.
+
+## Robotic Arm
+
+The materials used for the robotic arm were too fragile; both the 3D printed components and the cut acrylic.
+
+## Control
+
+The scripts written for the motors, servos and actuators were not updatable - i.e. changes required ending running processes and starting new ones. The servos (as a result of the prior)
+
+## Structure
+
+The final design was missing a full CAD assembly, leading to unforeseen design limitations. One such limitation was that too many structures were located in proximity to the arm, restricting its motion.
+
+The Raspberry Pi and battery mounting was badly designed and, while untested, would likely not have survived a vibration test. 
+
+The axle design took up too great a volume unnecessarily, preventing using the space beneath the chassis for other systems.
+
+No passive resting solution was provided for the robotic arm, making it more susceptible to vibrations.
+
+## Communications
+
+Communication was all done via the onboard WiFi chipset.
